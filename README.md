@@ -1,7 +1,7 @@
 # Hi there, I'm Aakash Sinha! 👋
 
 ### 🎓 Aspiring Data Scientist & ML Engineer
-I am a recent **B.Tech in CSE (AI & ML)** graduate with advanced specialization in Data Science. I focus on translating structured and unstructured data into actionable insights through statistical modeling, predictive analytics, and automated machine learning pipelines.
+I am a recent **B.Tech in CSE (AI & ML)** graduated with advanced specialization in Data Science. I focus on translating structured and unstructured data into actionable insights through statistical modeling, predictive analytics, and automated machine learning pipelines.
 <div align="center">
 <div align="center">
 
